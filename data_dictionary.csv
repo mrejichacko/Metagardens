@@ -1,0 +1,353 @@
+file_location,dataset_name,dataset_structure,column_name,data_type,description
+data,checklist_of_species.csv,Tabular,Name,Character,Scientific name of the recorded taxon
+data,checklist_of_species.csv,Tabular,Rank,Categorical,"Taxonomic rank of the recorded taxon (e.g. species, genus or family)"
+data,checklist_of_species.csv,Tabular,Genus,Character,Genus to which the taxon belongs
+data,checklist_of_species.csv,Tabular,Family,Character,Taxonomic family to which the taxon belongs
+data,checklist_of_species.csv,Tabular,Order,Character,Taxonomic order to which the taxon belongs
+data,checklist_of_species.csv,Tabular,DF_name,Character,Scientific name of the recorded taxon in datasets produced by David Frey
+data,checklist_of_species.csv,Tabular,JA_name,Character,Scientific name of the recorded taxon in datasets produced by Joan Casanelles Abella
+data,checklist_of_species.csv,Tabular,group,Categorical,Broad group to which the taxon was assigned
+data,checklist_of_species.csv,Tabular,Pollinator,Binary,Indicates whether the taxon is classified as a pollinator
+data,checklist_of_species.csv,Tabular,Herbivore,Binary,Indicates whether the taxon is classified as a herbivore
+data,checklist_of_species.csv,Tabular,Predator,Binary,Indicates whether the taxon is classified as a predator
+data,checklist_of_species.csv,Tabular,Parasitoid,Binary,Indicates whether the taxon is classified as a parasitoid
+data,checklist_of_species.csv,Tabular,Kleptoparasitic,Binary,Indicates whether the taxon exhibits kleptoparasitism
+data,checklist_of_species.csv,Tabular,Flowers,Binary,Indicates whether plant taxon is a flowering plant
+data,co-occurrence_matrix.csv,Tabular,Name,Character,Scientific name of the recorded taxon
+data,co-occurrence_matrix.csv,Tabular,1 to 85,Binary,Taxon presence (1) or absence (0) in the garden identified by the column header
+data,environmental_predictors_raw.csv,Tabular,site,Categorical,Unique identifier of the sampled garden.
+data,environmental_predictors_raw.csv,Tabular,garden_area,Numeric,"Total area of the sampled garden lot (Frey & Moretti, 2019) in m²"
+data,environmental_predictors_raw.csv,Tabular,gardentype_allotment,Binary,Indicates whether the sampled garden is an allotment garden or a private garden.
+data,environmental_predictors_raw.csv,Tabular,cop_imp_2015_500,Numeric,"Proportion of impervious surface within a 500-m buffer around the garden in 2015, derived from Copernicus Imperviousness Density 2015 (20-m resolution)."
+data,environmental_predictors_raw.csv,Tabular,cop_imp_change_500,Numeric,"Change in impervious surface cover within a 500-m buffer around the garden between 2006 and 2015, derived from Copernicus Imperviousness Density datasets (20-m resolution)."
+data,environmental_predictors_raw.csv,Tabular,Lidar_500m_Buildings_avg,Numeric,"Mean building height within a 500-m buffer around the garden, derived from LiDAR data collected in 2014."
+data,environmental_predictors_raw.csv,Tabular,Lidar_500m_Vegetation_std,Numeric,"Standard deviation of vegetation height within a 500-m buffer around the garden, representing vegetation height heterogeneity. Derived from LiDAR data collected in 2014."
+data,environmental_predictors_raw.csv,Tabular,water,Numeric,"Relative cover of water within the garden, based on the local habitat inventory."
+data,environmental_predictors_raw.csv,Tabular,detritus,Numeric,"Relative cover of detritus within the garden, based on the local habitat inventory."
+data,environmental_predictors_raw.csv,Tabular,Management_Intensity_ranged,Numeric,"Standardised cumulative index of garden management intensity based on the frequency of horticultural activities affecting soil, leaf litter, grasses, shrubs and trees (Casanelles-Abella et al., 2026; Goddard et al., 2013)."
+data,environmental_predictors_raw.csv,Tabular,structural_diversity,Numeric,"Shannon diversity index of land-cover types within the garden, representing local habitat structural diversity (Casanelles-Abella et al., 2026)."
+data,environmental_predictors_raw.csv,Tabular,plant_diversity,Numeric,"Shannon diversity index of vascular plant species within the garden, based on the botanical inventory described by Frey & Moretti (2019)."
+data,environmental_predictors_raw.csv,Tabular,dist_forest,Numeric,"Distance from the garden to the nearest forest, derived from the Habitat Map of Zurich (Grün Stadt Zürich, 2022; 1-m resolution)."
+data,environmental_predictors_raw.csv,Tabular,dist_water,Numeric,"Distance from the garden to the nearest body of water, derived from the Habitat Map of Zurich (Grün Stadt Zürich, 2022; 1-m resolution)."
+data,environmental_predictors_raw.csv,Tabular,cohesion_green,Numeric,"Green Patch Cohesion Index within a 500-m buffer around the garden, representing the spatial connectedness of green habitat patches. Derived from the Habitat Map of Zurich (Grün Stadt Zürich, 2022; 1-m resolution)."
+data,environmental_predictors_raw.csv,Tabular,n_habitats_typ3_500m,Integer,"Number of distinct habitat types within a 500-m buffer around the garden, out of 62 possible habitat types in the Habitat Map of Zurich (Grün Stadt Zürich, 2022; 1-m resolution)."
+data,environmental_predictors_raw.csv,Tabular,prop_high_NDVI,Numeric,"Proportion of areas with high Normalised Difference Vegetation Index (NDVI) within a 500-m buffer around the garden, derived from the structural vegetation topology map of Casciano et al. (2026)."
+data,local_genus_networks.rds,List of 85 data frames,Source_Name,Character,Scientific name or feeding guild designation of the consumer node in an inferred trophic interaction.
+data,local_genus_networks.rds,List of 85 data frames,Source_Rank,Categorical,Taxonomic rank or classification of the consumer node (e.g. genus or feeding guild).
+data,local_genus_networks.rds,List of 85 data frames,Target_Name,Character,Scientific name or feeding guild designation of the resource node in an inferred trophic interaction.
+data,local_genus_networks.rds,List of 85 data frames,Target_Rank,Categorical,"Taxonomic rank or classification of the resource node (e.g. genus, kingdom or feeding guild)."
+data,local_network_metrics.csv,Tabular,Id,Categorical,Unique identifier of the sampled garden.
+data,local_network_metrics.csv,Tabular,richness,Integer,Total number of nodes representing taxa and resource guilds within the inferred local food web.
+data,local_network_metrics.csv,Tabular,links,Integer,Total number of inferred trophic interactions within the local food web.
+data,local_network_metrics.csv,Tabular,connectance,Numeric,Proportion of possible trophic interactions realised within the local food web.
+data,local_network_metrics.csv,Tabular,prim_cons_rich,Integer,"Number of primary consumer taxa within the local food web, defined as taxa feeding exclusively on basal resources (trophic level = 2), based on their trophic position in the metaweb."
+data,local_network_metrics.csv,Tabular,pred_rich,Integer,"Number of higher-order consumer taxa within the local food web, defined as taxa feeding on at least one resource with a trophic level of 2 or higher, based on their trophic position in the metaweb."
+data,local_network_metrics.csv,Tabular,plant_rich,Integer,Number of plant taxa within the local food web.
+data,local_network_metrics.csv,Tabular,degree_skewness,Numeric,"Skewness of the node degree distribution within the food web, calculated using skewness() from the R package e1071."
+data,local_network_metrics.csv,Tabular,generality,Numeric,Mean number of resources per consumer within the local food web.
+data,local_network_metrics.csv,Tabular,mean_trophic_level,Numeric,"Mean prey-averaged trophic level across taxa within the local food web, calculated using PreyAveragedTrophicLevel() from the R package cheddar."
+data,local_network_metrics.csv,Tabular,omnivory,Numeric,"Mean standard deviation of prey trophic levels across consumers within the local food web, based on prey-averaged trophic levels calculated using cheddar."
+data,local_network_metrics.csv,Tabular,nestedness,Numeric,"Degree of nestedness of trophic interactions, quantified using Nestedness based on Overlap and Decreasing Fill (NODF), implemented in nestednodf() from the R package vegan."
+data,local_network_metrics.csv,Tabular,modularity,Numeric,"Degree to which trophic interactions are organised into relatively distinct modules, calculated using the Walktrap community detection algorithm (cluster_walktrap() and modularity() from the R package igraph), disregarding interaction direction during community detection."
+data,local_network_null_metrics.csv,Tabular,Id,Categorical,Unique identifier of the sampled garden.
+data,local_network_null_metrics.csv,Tabular,richness,Integer,Total number of nodes within the randomised local food web. Node richness was preserved from the original inferred food web.
+data,local_network_null_metrics.csv,Tabular,links,Integer,Total number of trophic interactions within the randomised local food web. Link richness was preserved from the original inferred food web.
+data,local_network_null_metrics.csv,Tabular,connectance,Numeric,Proportion of possible trophic interactions realised within the randomised local food web.
+data,local_network_null_metrics.csv,Tabular,degree_skewness,Numeric,"Skewness of the node degree distribution within the randomised food web, calculated using skewness() from the R package e1071."
+data,local_network_null_metrics.csv,Tabular,mean_trophic_level,Numeric,"Mean prey-averaged trophic level across taxa within the randomised food web, calculated using PreyAveragedTrophicLevel() from the R package cheddar."
+data,local_network_null_metrics.csv,Tabular,omnivory,Numeric,"Mean standard deviation of prey trophic levels across consumers within the randomised food web, based on prey-averaged trophic levels calculated using cheddar."
+data,local_network_null_metrics.csv,Tabular,nestedness,Numeric,"Nestedness of trophic interactions within the randomised food web, quantified using NODF and nestednodf() from the R package vegan."
+data,local_network_null_metrics.csv,Tabular,modularity,Numeric,"Modularity of the randomised food web, calculated using the Walktrap community detection algorithm implemented in the R package igraph."
+data,local_network_null_metrics.csv,Tabular,NullIter,Integer,"Iteration identifier of the randomised food web generated for each garden. A total of 1,000 null-model iterations were performed per garden."
+data,metaweb.csv,Tabular,ID,Character,"Interaction identifier constructed by concatenating Source_Name and Target_Name, identifying each directed consumer–resource pair."
+data,metaweb.csv,Tabular,Source_Name,Character,Scientific name or feeding guild designation of the consumer involved in the trophic interaction.
+data,metaweb.csv,Tabular,Source_Rank,Categorical,"Taxonomic rank or classification of the consumer (e.g. species, genus or feeding guild)."
+data,metaweb.csv,Tabular,Source_Life_Stage,Categorical,"Life stage of the consumer associated with the trophic interaction, where this information is available."
+data,metaweb.csv,Tabular,Target_Name,Character,Scientific name or feeding guild designation of the resource involved in the trophic interaction.
+data,metaweb.csv,Tabular,Target_Rank,Categorical,"Taxonomic rank or classification of the resource (e.g. species, genus, kingdom or feeding guild)."
+data,metaweb.csv,Tabular,Target_Life_Stage,Categorical,"Life stage of the resource associated with the trophic interaction, where this information is available."
+data,metaweb.csv,Tabular,Interaction_Type,Categorical,Classification of the trophic interaction between the consumer and the resource.
+data,metaweb.csv,Tabular,Inference,Categorical,Indicates the basis on which the trophic interaction was established or inferred.
+data,metaweb.csv,Tabular,Citation,Character,Reference identifier for the literature or data source supporting the trophic interaction. Corresponding full bibliographic references are provided in metaweb_citations.xlsx.
+data,metaweb_citations.xlsx::citations_metadata,Tabular,Citation,Character,Reference identifier corresponding to the Citation field in metaweb.csv.
+data,metaweb_citations.xlsx::citations_metadata,Tabular,Full_Reference,Character,Full bibliographic reference of the literature or data source supporting the associated trophic interaction(s).
+data,modelling_df.rds,Tabular,site,Categorical,Unique identifier of the sampled garden.
+data,modelling_df.rds,Tabular,lan_pc1,Numeric,"Score on the first principal component of landscape-scale environmental predictors, representing the urban density gradient and explaining 50.7% of the variance."
+data,modelling_df.rds,Tabular,lan_pc2,Numeric,Score on the second principal component of landscape-scale environmental predictors.
+data,modelling_df.rds,Tabular,loc_pc1,Numeric,"Score on the first principal component of local environmental predictors, representing the local habitat quality gradient and explaining 40.1% of the variance."
+data,modelling_df.rds,Tabular,loc_pc2,Numeric,Score on the second principal component of local environmental predictors.
+data,modelling_df.rds,Tabular,plant_diversity,Numeric,"Shannon diversity index of vascular plant species within the garden, based on the botanical inventory described by Frey & Moretti (2019)."
+data,modelling_df.rds,Tabular,garden_area,Numeric,Area of the sampled garden lot. Garden area was log-transformed and standardised for statistical analyses.
+data,modelling_df.rds,Tabular,garden_type,Categorical,"Garden type, distinguishing private gardens from allotment gardens."
+data,modelling_df.rds,Tabular,richness,Integer,Total number of nodes representing taxa and resource guilds within the inferred local food web.
+data,modelling_df.rds,Tabular,links,Integer,Total number of inferred trophic interactions within the local food web.
+data,modelling_df.rds,Tabular,connectance,Numeric,Proportion of possible trophic interactions realised within the local food web.
+data,modelling_df.rds,Tabular,prim_cons_rich,Integer,"Number of primary consumer taxa within the local food web, defined as taxa feeding exclusively on basal resources (trophic level = 2), based on their trophic position in the metaweb."
+data,modelling_df.rds,Tabular,pred_rich,Integer,"Number of higher-order consumer taxa within the local food web, defined as taxa feeding on at least one resource with a trophic level of 2 or higher, based on their trophic position in the metaweb."
+data,modelling_df.rds,Tabular,plant_rich,Integer,Number of plant taxa within the local food web.
+data,modelling_df.rds,Tabular,degree_skewness,Numeric,"Skewness of the node degree distribution within the food web, calculated using skewness() from the R package e1071."
+data,modelling_df.rds,Tabular,generality,Numeric,Mean number of resources per consumer within the local food web.
+data,modelling_df.rds,Tabular,mean_trophic_level,Numeric,"Mean prey-averaged trophic level across taxa within the local food web, calculated using PreyAveragedTrophicLevel() from the R package cheddar."
+data,modelling_df.rds,Tabular,omnivory,Numeric,"Mean standard deviation of prey trophic levels across consumers within the local food web, based on prey-averaged trophic levels calculated using cheddar."
+data,modelling_df.rds,Tabular,nestedness,Numeric,"Degree of nestedness of trophic interactions, quantified using Nestedness based on Overlap and Decreasing Fill (NODF), implemented in nestednodf() from the R package vegan."
+data,modelling_df.rds,Tabular,modularity,Numeric,"Degree to which trophic interactions are organised into relatively distinct modules, calculated using the Walktrap community detection algorithm implemented in the R package igraph."
+data,modelling_df.rds,Tabular,modularity_z,Numeric,"Null-model-standardised modularity, expressed as the difference between inferred local food-web modularity and mean null-model modularity, divided by the standard deviation of null-model modularity."
+data,modelling_df.rds,Tabular,nestedness_z,Numeric,"Null-model-standardised nestedness, expressed as the difference between inferred local food-web nestedness and mean null-model nestedness, divided by the standard deviation of null-model nestedness."
+data,modelling_df.rds,Tabular,ds_z,Numeric,"Null-model-standardised node degree skewness, expressed as the difference between inferred local food-web degree skewness and mean null-model degree skewness, divided by the standard deviation of null-model degree skewness."
+data,pca_environmental_predictors.csv,Tabular,site,Categorical,Unique identifier of the sampled garden.
+data,pca_environmental_predictors.csv,Tabular,lan_pc1,Numeric,"Score on the first principal component of landscape-scale environmental predictors, representing the urban density gradient and explaining 50.7% of the variance."
+data,pca_environmental_predictors.csv,Tabular,lan_pc2,Numeric,Score on the second principal component of landscape-scale environmental predictors.
+data,pca_environmental_predictors.csv,Tabular,loc_pc1,Numeric,"Score on the first principal component of local environmental predictors, representing the local habitat quality gradient and explaining 40.1% of the variance."
+data,pca_environmental_predictors.csv,Tabular,loc_pc2,Numeric,Score on the second principal component of local environmental predictors.
+output/results,extinction_random.csv,Tabular,step,Integer,"Sequential extinction step, representing the number of primary animal taxon removals performed during the simulated extinction sequence."
+output/results,extinction_random.csv,Tabular,animals_left,Integer,Number of animal taxa remaining in the local food web after the primary removal and all resulting secondary extinctions at the corresponding extinction step.
+output/results,extinction_random.csv,Tabular,species_left,Integer,"Total number of nodes remaining in the local food web, including animal taxa and basal resources, after the primary removal and all resulting secondary extinctions."
+output/results,extinction_random.csv,Tabular,largest_wcc,Integer,Number of nodes belonging to the largest weakly connected component of the local food web following primary and secondary extinctions at the corresponding extinction step.
+output/results,extinction_random.csv,Tabular,n_wccs,Integer,"Number of weakly connected components remaining in the local food web at the corresponding extinction step, representing the degree of network fragmentation."
+output/results,extinction_random.csv,Tabular,replicate,Integer,"Identifier of the extinction simulation replicate. A total of 1,000 replicate simulations were performed per garden and extinction scenario."
+output/results,extinction_random.csv,Tabular,garden,Categorical,Unique identifier of the sampled garden.
+output/results,extinction_sens_k15.csv,Tabular,step,Integer,"Sequential extinction step, representing the number of primary animal taxon removals performed during the simulated extinction sequence."
+output/results,extinction_sens_k15.csv,Tabular,animals_left,Integer,Number of animal taxa remaining in the local food web after the primary removal and all resulting secondary extinctions at the corresponding extinction step.
+output/results,extinction_sens_k15.csv,Tabular,species_left,Integer,"Total number of nodes remaining in the local food web, including animal taxa and basal resources, after the primary removal and all resulting secondary extinctions."
+output/results,extinction_sens_k15.csv,Tabular,largest_wcc,Integer,Number of nodes belonging to the largest weakly connected component of the local food web following primary and secondary extinctions at the corresponding extinction step.
+output/results,extinction_sens_k15.csv,Tabular,n_wccs,Integer,"Number of weakly connected components remaining in the local food web at the corresponding extinction step, representing the degree of network fragmentation."
+output/results,extinction_sens_k15.csv,Tabular,replicate,Integer,"Identifier of the extinction simulation replicate. A total of 1,000 replicate simulations were performed per garden and extinction scenario."
+output/results,extinction_sens_k15.csv,Tabular,garden,Categorical,Unique identifier of the sampled garden.
+output/results,extinction_sens_k22.csv,Tabular,step,Integer,"Sequential extinction step, representing the number of primary animal taxon removals performed during the simulated extinction sequence."
+output/results,extinction_sens_k22.csv,Tabular,animals_left,Integer,Number of animal taxa remaining in the local food web after the primary removal and all resulting secondary extinctions at the corresponding extinction step.
+output/results,extinction_sens_k22.csv,Tabular,species_left,Integer,"Total number of nodes remaining in the local food web, including animal taxa and basal resources, after the primary removal and all resulting secondary extinctions."
+output/results,extinction_sens_k22.csv,Tabular,largest_wcc,Integer,Number of nodes belonging to the largest weakly connected component of the local food web following primary and secondary extinctions at the corresponding extinction step.
+output/results,extinction_sens_k22.csv,Tabular,n_wccs,Integer,"Number of weakly connected components remaining in the local food web at the corresponding extinction step, representing the degree of network fragmentation."
+output/results,extinction_sens_k22.csv,Tabular,replicate,Integer,"Identifier of the extinction simulation replicate. A total of 1,000 replicate simulations were performed per garden and extinction scenario."
+output/results,extinction_sens_k22.csv,Tabular,garden,Categorical,Unique identifier of the sampled garden.
+output/results,extinction_sens_k28.csv,Tabular,step,Integer,"Sequential extinction step, representing the number of primary animal taxon removals performed during the simulated extinction sequence."
+output/results,extinction_sens_k28.csv,Tabular,animals_left,Integer,Number of animal taxa remaining in the local food web after the primary removal and all resulting secondary extinctions at the corresponding extinction step.
+output/results,extinction_sens_k28.csv,Tabular,species_left,Integer,"Total number of nodes remaining in the local food web, including animal taxa and basal resources, after the primary removal and all resulting secondary extinctions."
+output/results,extinction_sens_k28.csv,Tabular,largest_wcc,Integer,Number of nodes belonging to the largest weakly connected component of the local food web following primary and secondary extinctions at the corresponding extinction step.
+output/results,extinction_sens_k28.csv,Tabular,n_wccs,Integer,"Number of weakly connected components remaining in the local food web at the corresponding extinction step, representing the degree of network fragmentation."
+output/results,extinction_sens_k28.csv,Tabular,replicate,Integer,"Identifier of the extinction simulation replicate. A total of 1,000 replicate simulations were performed per garden and extinction scenario."
+output/results,extinction_sens_k28.csv,Tabular,garden,Categorical,Unique identifier of the sampled garden.
+output/results,extinction_sens_k7.csv,Tabular,step,Integer,"Sequential extinction step, representing the number of primary animal taxon removals performed during the simulated extinction sequence."
+output/results,extinction_sens_k7.csv,Tabular,animals_left,Integer,Number of animal taxa remaining in the local food web after the primary removal and all resulting secondary extinctions at the corresponding extinction step.
+output/results,extinction_sens_k7.csv,Tabular,species_left,Integer,"Total number of nodes remaining in the local food web, including animal taxa and basal resources, after the primary removal and all resulting secondary extinctions."
+output/results,extinction_sens_k7.csv,Tabular,largest_wcc,Integer,Number of nodes belonging to the largest weakly connected component of the local food web following primary and secondary extinctions at the corresponding extinction step.
+output/results,extinction_sens_k7.csv,Tabular,n_wccs,Integer,"Number of weakly connected components remaining in the local food web at the corresponding extinction step, representing the degree of network fragmentation."
+output/results,extinction_sens_k7.csv,Tabular,replicate,Integer,"Identifier of the extinction simulation replicate. A total of 1,000 replicate simulations were performed per garden and extinction scenario."
+output/results,extinction_sens_k7.csv,Tabular,garden,Categorical,Unique identifier of the sampled garden.
+output/results,extinction_sens_k93.csv,Tabular,step,Integer,"Sequential extinction step, representing the number of primary animal taxon removals performed during the simulated extinction sequence."
+output/results,extinction_sens_k93.csv,Tabular,animals_left,Integer,Number of animal taxa remaining in the local food web after the primary removal and all resulting secondary extinctions at the corresponding extinction step.
+output/results,extinction_sens_k93.csv,Tabular,species_left,Integer,"Total number of nodes remaining in the local food web, including animal taxa and basal resources, after the primary removal and all resulting secondary extinctions."
+output/results,extinction_sens_k93.csv,Tabular,largest_wcc,Integer,Number of nodes belonging to the largest weakly connected component of the local food web following primary and secondary extinctions at the corresponding extinction step.
+output/results,extinction_sens_k93.csv,Tabular,n_wccs,Integer,"Number of weakly connected components remaining in the local food web at the corresponding extinction step, representing the degree of network fragmentation."
+output/results,extinction_sens_k93.csv,Tabular,replicate,Integer,"Identifier of the extinction simulation replicate. A total of 1,000 replicate simulations were performed per garden and extinction scenario."
+output/results,extinction_sens_k93.csv,Tabular,garden,Categorical,Unique identifier of the sampled garden.
+output/results,occupancy_model_sensitivity.csv,Tabular,Genus,Character,Scientific name of the genus for which occupancy-model coefficients were extracted.
+output/results,occupancy_model_sensitivity.csv,Tabular,beta_lan,Numeric,"Genus-specific coefficient describing the relationship between urban density and occurrence probability, calculated as the sum of the fixed urban density effect and the genus-specific random slope deviation. More negative values indicate greater sensitivity to urban density."
+output/results,occupancy_model_sensitivity.csv,Tabular,beta_loc,Numeric,Estimated coefficient describing the relationship between local habitat quality and occurrence probability. Positive values indicate increasing occurrence probability with increasing local habitat quality.
+output/results,occupancy_model_sensitivity.csv,Tabular,intercept,Numeric,Estimated intercept representing the baseline log-odds of genus occurrence when continuous predictors equal zero and categorical predictors are at their reference levels.
+output/results,robustness_random.csv,Tabular,replicate,Integer,Identifier of the extinction simulation replicate.
+output/results,robustness_random.csv,Tabular,start_lwcc,Integer,Initial number of nodes belonging to the largest weakly connected component of the local food web before any extinctions.
+output/results,robustness_random.csv,Tabular,start_animals,Integer,Initial number of animal taxa within the local food web before any extinctions.
+output/results,robustness_random.csv,Tabular,A1,Numeric,Area under the simulated extinction curve describing the decline in the size of the largest weakly connected component during sequential extinctions.
+output/results,robustness_random.csv,Tabular,A2,Numeric,"Reference area under an idealised linear decline in the size of the largest weakly connected component, used to standardise the simulated extinction curve."
+output/results,robustness_random.csv,Tabular,Rcoef,Numeric,Robustness coefficient calculated as the ratio of the area under the simulated extinction curve to the reference area under an idealised linear decline. Lower values indicate more rapid structural collapse of the food web.
+output/results,robustness_random.csv,Tabular,R50_animals,Numeric,"Proportion of primary animal taxon removals required for the number of remaining animal taxa to decline to 50% of its initial value, accounting for secondary extinctions."
+output/results,robustness_random.csv,Tabular,garden,Categorical,Unique identifier of the sampled garden.
+output/results,robustness_sens_k15.csv,Tabular,replicate,Integer,Identifier of the extinction simulation replicate.
+output/results,robustness_sens_k15.csv,Tabular,start_lwcc,Integer,Initial number of nodes belonging to the largest weakly connected component of the local food web before any extinctions.
+output/results,robustness_sens_k15.csv,Tabular,start_animals,Integer,Initial number of animal taxa within the local food web before any extinctions.
+output/results,robustness_sens_k15.csv,Tabular,A1,Numeric,Area under the simulated extinction curve describing the decline in the size of the largest weakly connected component during sequential extinctions.
+output/results,robustness_sens_k15.csv,Tabular,A2,Numeric,"Reference area under an idealised linear decline in the size of the largest weakly connected component, used to standardise the simulated extinction curve."
+output/results,robustness_sens_k15.csv,Tabular,Rcoef,Numeric,Robustness coefficient calculated as the ratio of the area under the simulated extinction curve to the reference area under an idealised linear decline. Lower values indicate more rapid structural collapse of the food web.
+output/results,robustness_sens_k15.csv,Tabular,R50_animals,Numeric,"Proportion of primary animal taxon removals required for the number of remaining animal taxa to decline to 50% of its initial value, accounting for secondary extinctions."
+output/results,robustness_sens_k15.csv,Tabular,garden,Categorical,Unique identifier of the sampled garden.
+output/results,robustness_sens_k22.csv,Tabular,replicate,Integer,Identifier of the extinction simulation replicate.
+output/results,robustness_sens_k22.csv,Tabular,start_lwcc,Integer,Initial number of nodes belonging to the largest weakly connected component of the local food web before any extinctions.
+output/results,robustness_sens_k22.csv,Tabular,start_animals,Integer,Initial number of animal taxa within the local food web before any extinctions.
+output/results,robustness_sens_k22.csv,Tabular,A1,Numeric,Area under the simulated extinction curve describing the decline in the size of the largest weakly connected component during sequential extinctions.
+output/results,robustness_sens_k22.csv,Tabular,A2,Numeric,"Reference area under an idealised linear decline in the size of the largest weakly connected component, used to standardise the simulated extinction curve."
+output/results,robustness_sens_k22.csv,Tabular,Rcoef,Numeric,Robustness coefficient calculated as the ratio of the area under the simulated extinction curve to the reference area under an idealised linear decline. Lower values indicate more rapid structural collapse of the food web.
+output/results,robustness_sens_k22.csv,Tabular,R50_animals,Numeric,"Proportion of primary animal taxon removals required for the number of remaining animal taxa to decline to 50% of its initial value, accounting for secondary extinctions."
+output/results,robustness_sens_k22.csv,Tabular,garden,Categorical,Unique identifier of the sampled garden.
+output/results,robustness_sens_k28.csv,Tabular,replicate,Integer,Identifier of the extinction simulation replicate.
+output/results,robustness_sens_k28.csv,Tabular,start_lwcc,Integer,Initial number of nodes belonging to the largest weakly connected component of the local food web before any extinctions.
+output/results,robustness_sens_k28.csv,Tabular,start_animals,Integer,Initial number of animal taxa within the local food web before any extinctions.
+output/results,robustness_sens_k28.csv,Tabular,A1,Numeric,Area under the simulated extinction curve describing the decline in the size of the largest weakly connected component during sequential extinctions.
+output/results,robustness_sens_k28.csv,Tabular,A2,Numeric,"Reference area under an idealised linear decline in the size of the largest weakly connected component, used to standardise the simulated extinction curve."
+output/results,robustness_sens_k28.csv,Tabular,Rcoef,Numeric,Robustness coefficient calculated as the ratio of the area under the simulated extinction curve to the reference area under an idealised linear decline. Lower values indicate more rapid structural collapse of the food web.
+output/results,robustness_sens_k28.csv,Tabular,R50_animals,Numeric,"Proportion of primary animal taxon removals required for the number of remaining animal taxa to decline to 50% of its initial value, accounting for secondary extinctions."
+output/results,robustness_sens_k28.csv,Tabular,garden,Categorical,Unique identifier of the sampled garden.
+output/results,robustness_sens_k7.csv,Tabular,replicate,Integer,Identifier of the extinction simulation replicate.
+output/results,robustness_sens_k7.csv,Tabular,start_lwcc,Integer,Initial number of nodes belonging to the largest weakly connected component of the local food web before any extinctions.
+output/results,robustness_sens_k7.csv,Tabular,start_animals,Integer,Initial number of animal taxa within the local food web before any extinctions.
+output/results,robustness_sens_k7.csv,Tabular,A1,Numeric,Area under the simulated extinction curve describing the decline in the size of the largest weakly connected component during sequential extinctions.
+output/results,robustness_sens_k7.csv,Tabular,A2,Numeric,"Reference area under an idealised linear decline in the size of the largest weakly connected component, used to standardise the simulated extinction curve."
+output/results,robustness_sens_k7.csv,Tabular,Rcoef,Numeric,Robustness coefficient calculated as the ratio of the area under the simulated extinction curve to the reference area under an idealised linear decline. Lower values indicate more rapid structural collapse of the food web.
+output/results,robustness_sens_k7.csv,Tabular,R50_animals,Numeric,"Proportion of primary animal taxon removals required for the number of remaining animal taxa to decline to 50% of its initial value, accounting for secondary extinctions."
+output/results,robustness_sens_k7.csv,Tabular,garden,Categorical,Unique identifier of the sampled garden.
+output/results,robustness_sens_k93.csv,Tabular,replicate,Integer,Identifier of the extinction simulation replicate.
+output/results,robustness_sens_k93.csv,Tabular,start_lwcc,Integer,Initial number of nodes belonging to the largest weakly connected component of the local food web before any extinctions.
+output/results,robustness_sens_k93.csv,Tabular,start_animals,Integer,Initial number of animal taxa within the local food web before any extinctions.
+output/results,robustness_sens_k93.csv,Tabular,A1,Numeric,Area under the simulated extinction curve describing the decline in the size of the largest weakly connected component during sequential extinctions.
+output/results,robustness_sens_k93.csv,Tabular,A2,Numeric,"Reference area under an idealised linear decline in the size of the largest weakly connected component, used to standardise the simulated extinction curve."
+output/results,robustness_sens_k93.csv,Tabular,Rcoef,Numeric,Robustness coefficient calculated as the ratio of the area under the simulated extinction curve to the reference area under an idealised linear decline. Lower values indicate more rapid structural collapse of the food web.
+output/results,robustness_sens_k93.csv,Tabular,R50_animals,Numeric,"Proportion of primary animal taxon removals required for the number of remaining animal taxa to decline to 50% of its initial value, accounting for secondary extinctions."
+output/results,robustness_sens_k93.csv,Tabular,garden,Categorical,Unique identifier of the sampled garden.
+output/results/sem_random,sem_standardised_coefficients.csv,Tabular,Response,Character,Response variable of the SEM component model.
+output/results/sem_random,sem_standardised_coefficients.csv,Tabular,Predictor,Character,Predictor variable associated with the estimated SEM path coefficient.
+output/results/sem_random,sem_standardised_coefficients.csv,Tabular,Estimate,Numeric,Unstandardised regression coefficient representing the direct relationship between the predictor and response variable.
+output/results/sem_random,sem_standardised_coefficients.csv,Tabular,Std.Error,Numeric,Standard error of the unstandardised regression coefficient.
+output/results/sem_random,sem_standardised_coefficients.csv,Tabular,DF,Numeric,Degrees of freedom associated with the coefficient significance test.
+output/results/sem_random,sem_standardised_coefficients.csv,Tabular,Crit.Value,Numeric,Test statistic associated with the regression coefficient (t-statistic for linear component models).
+output/results/sem_random,sem_standardised_coefficients.csv,Tabular,P.Value,Numeric,P-value associated with the estimated regression coefficient.
+output/results/sem_random,sem_standardised_coefficients.csv,Tabular,Std.Estimate,Numeric,Standardised regression coefficient representing the direct relationship between the predictor and response variable.
+output/results/sem_random,sem_standardised_coefficients.csv,Tabular,sig_code,Categorical,Statistical significance code derived from the P-value associated with the estimated coefficient.
+output/results/sem_random,sem_standardised_coefficients.csv,Tabular,model,Categorical,Identifier of the SEM structure (network composition or network structure).
+output/results/sem_random,semeff_effects.csv,Tabular,Response,Character,Response variable for which the SEM effect was estimated.
+output/results/sem_random,semeff_effects.csv,Tabular,effect_type,Categorical,"Type of estimated effect, distinguishing direct, indirect and total effects."
+output/results/sem_random,semeff_effects.csv,Tabular,Predictor,Character,Predictor variable for which the effect was estimated.
+output/results/sem_random,semeff_effects.csv,Tabular,estimate,Numeric,"Estimated standardised effect of the predictor on the response variable, calculated using the R package semEff."
+output/results/sem_random,semeff_effects.csv,Tabular,bias,Numeric,Estimated bootstrap bias of the effect estimate.
+output/results/sem_random,semeff_effects.csv,Tabular,std_err,Numeric,Bootstrap standard error of the estimated effect.
+output/results/sem_random,semeff_effects.csv,Tabular,lower,Numeric,Lower bound of the 95% bootstrap confidence interval of the estimated effect.
+output/results/sem_random,semeff_effects.csv,Tabular,upper,Numeric,Upper bound of the 95% bootstrap confidence interval of the estimated effect.
+output/results/sem_random,semeff_effects.csv,Tabular,model,Categorical,Identifier of the SEM structure (network composition or network structure).
+output/results/sem_random,semeff_effects.csv,Tabular,sig,Binary,Indicator of whether the estimated effect is statistically significan.
+output/results/sem_urban_sensitivity,sem_standardised_coefficients.csv,Tabular,Response,Character,Response variable of the SEM component model.
+output/results/sem_urban_sensitivity,sem_standardised_coefficients.csv,Tabular,Predictor,Character,Predictor variable associated with the estimated SEM path coefficient.
+output/results/sem_urban_sensitivity,sem_standardised_coefficients.csv,Tabular,Estimate,Numeric,Unstandardised regression coefficient representing the direct relationship between the predictor and response variable.
+output/results/sem_urban_sensitivity,sem_standardised_coefficients.csv,Tabular,Std.Error,Numeric,Standard error of the unstandardised regression coefficient.
+output/results/sem_urban_sensitivity,sem_standardised_coefficients.csv,Tabular,DF,Numeric,Degrees of freedom associated with the coefficient significance test.
+output/results/sem_urban_sensitivity,sem_standardised_coefficients.csv,Tabular,Crit.Value,Numeric,Test statistic associated with the regression coefficient (t-statistic for linear component models).
+output/results/sem_urban_sensitivity,sem_standardised_coefficients.csv,Tabular,P.Value,Numeric,P-value associated with the estimated regression coefficient.
+output/results/sem_urban_sensitivity,sem_standardised_coefficients.csv,Tabular,Std.Estimate,Numeric,Standardised regression coefficient representing the direct relationship between the predictor and response variable.
+output/results/sem_urban_sensitivity,sem_standardised_coefficients.csv,Tabular,sig_code,Categorical,Statistical significance code derived from the P-value associated with the estimated coefficient.
+output/results/sem_urban_sensitivity,sem_standardised_coefficients.csv,Tabular,model,Categorical,Identifier of the SEM structure (network composition or network structure).
+output/results/sem_urban_sensitivity,semeff_effects.csv,Tabular,Response,Character,Response variable for which the SEM effect was estimated.
+output/results/sem_urban_sensitivity,semeff_effects.csv,Tabular,effect_type,Categorical,"Type of estimated effect, distinguishing direct, indirect and total effects."
+output/results/sem_urban_sensitivity,semeff_effects.csv,Tabular,Predictor,Character,Predictor variable for which the effect was estimated.
+output/results/sem_urban_sensitivity,semeff_effects.csv,Tabular,estimate,Numeric,"Estimated standardised effect of the predictor on the response variable, calculated using the R package semEff."
+output/results/sem_urban_sensitivity,semeff_effects.csv,Tabular,bias,Numeric,Estimated bootstrap bias of the effect estimate.
+output/results/sem_urban_sensitivity,semeff_effects.csv,Tabular,std_err,Numeric,Bootstrap standard error of the estimated effect.
+output/results/sem_urban_sensitivity,semeff_effects.csv,Tabular,lower,Numeric,Lower bound of the 95% bootstrap confidence interval of the estimated effect.
+output/results/sem_urban_sensitivity,semeff_effects.csv,Tabular,upper,Numeric,Upper bound of the 95% bootstrap confidence interval of the estimated effect.
+output/results/sem_urban_sensitivity,semeff_effects.csv,Tabular,model,Categorical,Identifier of the SEM structure (network composition or network structure).
+output/results/sem_urban_sensitivity,semeff_effects.csv,Tabular,sig,Binary,Indicator of whether the estimated effect is statistically significant.
+output/results,summary_random.csv,Tabular,step,Integer,"Sequential extinction step, representing the number of primary animal taxon removals performed during the simulated extinction sequence."
+output/results,summary_random.csv,Tabular,garden,Categorical,Unique identifier of the sampled garden.
+output/results,summary_random.csv,Tabular,mean_species,Numeric,Mean number of remaining food-web nodes across simulation replicates.
+output/results,summary_random.csv,Tabular,sd_species,Numeric,Standard deviation of the number of remaining food-web nodes across simulation replicates.
+output/results,summary_random.csv,Tabular,mean_lwcc,Numeric,Mean number of nodes belonging to the largest weakly connected component across simulation replicates.
+output/results,summary_random.csv,Tabular,sd_lwcc,Numeric,Standard deviation of the size of the largest weakly connected component across simulation replicates.
+output/results,summary_random.csv,Tabular,mean_nwcc,Numeric,Mean number of weakly connected components remaining in the food web across simulation replicates.
+output/results,summary_random.csv,Tabular,sd_nwcc,Numeric,Standard deviation of the number of weakly connected components across simulation replicates.
+output/results,summary_random.csv,Tabular,n,Integer,Number of extinction simulation replicates contributing to the summary statistics at the corresponding garden and extinction step.
+output/results,summary_random.csv,Tabular,se_species,Numeric,Standard error of the mean number of remaining food-web nodes across simulation replicates.
+output/results,summary_random.csv,Tabular,lower_species,Numeric,Lower bound of the 95% confidence interval for the mean number of remaining food-web nodes.
+output/results,summary_random.csv,Tabular,upper_species,Numeric,Upper bound of the 95% confidence interval for the mean number of remaining food-web nodes.
+output/results,summary_random.csv,Tabular,se_lwcc,Numeric,Standard error of the mean size of the largest weakly connected component across simulation replicates.
+output/results,summary_random.csv,Tabular,lower_lwcc,Numeric,Lower bound of the 95% confidence interval for the mean size of the largest weakly connected component.
+output/results,summary_random.csv,Tabular,upper_lwcc,Numeric,Upper bound of the 95% confidence interval for the mean size of the largest weakly connected component.
+output/results,summary_random.csv,Tabular,se_nwcc,Numeric,Standard error of the mean number of weakly connected components across simulation replicates.
+output/results,summary_random.csv,Tabular,lower_nwcc,Numeric,Lower bound of the 95% confidence interval for the mean number of weakly connected components.
+output/results,summary_random.csv,Tabular,upper_nwcc,Numeric,Upper bound of the 95% confidence interval for the mean number of weakly connected components.
+output/results,summary_sens_k15.csv,Tabular,step,Integer,"Sequential extinction step, representing the number of primary animal taxon removals performed during the simulated extinction sequence."
+output/results,summary_sens_k15.csv,Tabular,garden,Categorical,Unique identifier of the sampled garden.
+output/results,summary_sens_k15.csv,Tabular,mean_species,Numeric,Mean number of remaining food-web nodes across simulation replicates.
+output/results,summary_sens_k15.csv,Tabular,sd_species,Numeric,Standard deviation of the number of remaining food-web nodes across simulation replicates.
+output/results,summary_sens_k15.csv,Tabular,mean_lwcc,Numeric,Mean number of nodes belonging to the largest weakly connected component across simulation replicates.
+output/results,summary_sens_k15.csv,Tabular,sd_lwcc,Numeric,Standard deviation of the size of the largest weakly connected component across simulation replicates.
+output/results,summary_sens_k15.csv,Tabular,mean_nwcc,Numeric,Mean number of weakly connected components remaining in the food web across simulation replicates.
+output/results,summary_sens_k15.csv,Tabular,sd_nwcc,Numeric,Standard deviation of the number of weakly connected components across simulation replicates.
+output/results,summary_sens_k15.csv,Tabular,n,Integer,Number of extinction simulation replicates contributing to the summary statistics at the corresponding garden and extinction step.
+output/results,summary_sens_k15.csv,Tabular,se_species,Numeric,Standard error of the mean number of remaining food-web nodes across simulation replicates.
+output/results,summary_sens_k15.csv,Tabular,lower_species,Numeric,Lower bound of the 95% confidence interval for the mean number of remaining food-web nodes.
+output/results,summary_sens_k15.csv,Tabular,upper_species,Numeric,Upper bound of the 95% confidence interval for the mean number of remaining food-web nodes.
+output/results,summary_sens_k15.csv,Tabular,se_lwcc,Numeric,Standard error of the mean size of the largest weakly connected component across simulation replicates.
+output/results,summary_sens_k15.csv,Tabular,lower_lwcc,Numeric,Lower bound of the 95% confidence interval for the mean size of the largest weakly connected component.
+output/results,summary_sens_k15.csv,Tabular,upper_lwcc,Numeric,Upper bound of the 95% confidence interval for the mean size of the largest weakly connected component.
+output/results,summary_sens_k15.csv,Tabular,se_nwcc,Numeric,Standard error of the mean number of weakly connected components across simulation replicates.
+output/results,summary_sens_k15.csv,Tabular,lower_nwcc,Numeric,Lower bound of the 95% confidence interval for the mean number of weakly connected components.
+output/results,summary_sens_k15.csv,Tabular,upper_nwcc,Numeric,Upper bound of the 95% confidence interval for the mean number of weakly connected components.
+output/results,summary_sens_k22.csv,Tabular,step,Integer,"Sequential extinction step, representing the number of primary animal taxon removals performed during the simulated extinction sequence."
+output/results,summary_sens_k22.csv,Tabular,garden,Categorical,Unique identifier of the sampled garden.
+output/results,summary_sens_k22.csv,Tabular,mean_species,Numeric,Mean number of remaining food-web nodes across simulation replicates.
+output/results,summary_sens_k22.csv,Tabular,sd_species,Numeric,Standard deviation of the number of remaining food-web nodes across simulation replicates.
+output/results,summary_sens_k22.csv,Tabular,mean_lwcc,Numeric,Mean number of nodes belonging to the largest weakly connected component across simulation replicates.
+output/results,summary_sens_k22.csv,Tabular,sd_lwcc,Numeric,Standard deviation of the size of the largest weakly connected component across simulation replicates.
+output/results,summary_sens_k22.csv,Tabular,mean_nwcc,Numeric,Mean number of weakly connected components remaining in the food web across simulation replicates.
+output/results,summary_sens_k22.csv,Tabular,sd_nwcc,Numeric,Standard deviation of the number of weakly connected components across simulation replicates.
+output/results,summary_sens_k22.csv,Tabular,n,Integer,Number of extinction simulation replicates contributing to the summary statistics at the corresponding garden and extinction step.
+output/results,summary_sens_k22.csv,Tabular,se_species,Numeric,Standard error of the mean number of remaining food-web nodes across simulation replicates.
+output/results,summary_sens_k22.csv,Tabular,lower_species,Numeric,Lower bound of the 95% confidence interval for the mean number of remaining food-web nodes.
+output/results,summary_sens_k22.csv,Tabular,upper_species,Numeric,Upper bound of the 95% confidence interval for the mean number of remaining food-web nodes.
+output/results,summary_sens_k22.csv,Tabular,se_lwcc,Numeric,Standard error of the mean size of the largest weakly connected component across simulation replicates.
+output/results,summary_sens_k22.csv,Tabular,lower_lwcc,Numeric,Lower bound of the 95% confidence interval for the mean size of the largest weakly connected component.
+output/results,summary_sens_k22.csv,Tabular,upper_lwcc,Numeric,Upper bound of the 95% confidence interval for the mean size of the largest weakly connected component.
+output/results,summary_sens_k22.csv,Tabular,se_nwcc,Numeric,Standard error of the mean number of weakly connected components across simulation replicates.
+output/results,summary_sens_k22.csv,Tabular,lower_nwcc,Numeric,Lower bound of the 95% confidence interval for the mean number of weakly connected components.
+output/results,summary_sens_k22.csv,Tabular,upper_nwcc,Numeric,Upper bound of the 95% confidence interval for the mean number of weakly connected components.
+output/results,summary_sens_k28.csv,Tabular,step,Integer,"Sequential extinction step, representing the number of primary animal taxon removals performed during the simulated extinction sequence."
+output/results,summary_sens_k28.csv,Tabular,garden,Categorical,Unique identifier of the sampled garden.
+output/results,summary_sens_k28.csv,Tabular,mean_species,Numeric,Mean number of remaining food-web nodes across simulation replicates.
+output/results,summary_sens_k28.csv,Tabular,sd_species,Numeric,Standard deviation of the number of remaining food-web nodes across simulation replicates.
+output/results,summary_sens_k28.csv,Tabular,mean_lwcc,Numeric,Mean number of nodes belonging to the largest weakly connected component across simulation replicates.
+output/results,summary_sens_k28.csv,Tabular,sd_lwcc,Numeric,Standard deviation of the size of the largest weakly connected component across simulation replicates.
+output/results,summary_sens_k28.csv,Tabular,mean_nwcc,Numeric,Mean number of weakly connected components remaining in the food web across simulation replicates.
+output/results,summary_sens_k28.csv,Tabular,sd_nwcc,Numeric,Standard deviation of the number of weakly connected components across simulation replicates.
+output/results,summary_sens_k28.csv,Tabular,n,Integer,Number of extinction simulation replicates contributing to the summary statistics at the corresponding garden and extinction step.
+output/results,summary_sens_k28.csv,Tabular,se_species,Numeric,Standard error of the mean number of remaining food-web nodes across simulation replicates.
+output/results,summary_sens_k28.csv,Tabular,lower_species,Numeric,Lower bound of the 95% confidence interval for the mean number of remaining food-web nodes.
+output/results,summary_sens_k28.csv,Tabular,upper_species,Numeric,Upper bound of the 95% confidence interval for the mean number of remaining food-web nodes.
+output/results,summary_sens_k28.csv,Tabular,se_lwcc,Numeric,Standard error of the mean size of the largest weakly connected component across simulation replicates.
+output/results,summary_sens_k28.csv,Tabular,lower_lwcc,Numeric,Lower bound of the 95% confidence interval for the mean size of the largest weakly connected component.
+output/results,summary_sens_k28.csv,Tabular,upper_lwcc,Numeric,Upper bound of the 95% confidence interval for the mean size of the largest weakly connected component.
+output/results,summary_sens_k28.csv,Tabular,se_nwcc,Numeric,Standard error of the mean number of weakly connected components across simulation replicates.
+output/results,summary_sens_k28.csv,Tabular,lower_nwcc,Numeric,Lower bound of the 95% confidence interval for the mean number of weakly connected components.
+output/results,summary_sens_k28.csv,Tabular,upper_nwcc,Numeric,Upper bound of the 95% confidence interval for the mean number of weakly connected components.
+output/results,summary_sens_k7.csv,Tabular,step,Integer,"Sequential extinction step, representing the number of primary animal taxon removals performed during the simulated extinction sequence."
+output/results,summary_sens_k7.csv,Tabular,garden,Categorical,Unique identifier of the sampled garden.
+output/results,summary_sens_k7.csv,Tabular,mean_species,Numeric,Mean number of remaining food-web nodes across simulation replicates.
+output/results,summary_sens_k7.csv,Tabular,sd_species,Numeric,Standard deviation of the number of remaining food-web nodes across simulation replicates.
+output/results,summary_sens_k7.csv,Tabular,mean_lwcc,Numeric,Mean number of nodes belonging to the largest weakly connected component across simulation replicates.
+output/results,summary_sens_k7.csv,Tabular,sd_lwcc,Numeric,Standard deviation of the size of the largest weakly connected component across simulation replicates.
+output/results,summary_sens_k7.csv,Tabular,mean_nwcc,Numeric,Mean number of weakly connected components remaining in the food web across simulation replicates.
+output/results,summary_sens_k7.csv,Tabular,sd_nwcc,Numeric,Standard deviation of the number of weakly connected components across simulation replicates.
+output/results,summary_sens_k7.csv,Tabular,n,Integer,Number of extinction simulation replicates contributing to the summary statistics at the corresponding garden and extinction step.
+output/results,summary_sens_k7.csv,Tabular,se_species,Numeric,Standard error of the mean number of remaining food-web nodes across simulation replicates.
+output/results,summary_sens_k7.csv,Tabular,lower_species,Numeric,Lower bound of the 95% confidence interval for the mean number of remaining food-web nodes.
+output/results,summary_sens_k7.csv,Tabular,upper_species,Numeric,Upper bound of the 95% confidence interval for the mean number of remaining food-web nodes.
+output/results,summary_sens_k7.csv,Tabular,se_lwcc,Numeric,Standard error of the mean size of the largest weakly connected component across simulation replicates.
+output/results,summary_sens_k7.csv,Tabular,lower_lwcc,Numeric,Lower bound of the 95% confidence interval for the mean size of the largest weakly connected component.
+output/results,summary_sens_k7.csv,Tabular,upper_lwcc,Numeric,Upper bound of the 95% confidence interval for the mean size of the largest weakly connected component.
+output/results,summary_sens_k7.csv,Tabular,se_nwcc,Numeric,Standard error of the mean number of weakly connected components across simulation replicates.
+output/results,summary_sens_k7.csv,Tabular,lower_nwcc,Numeric,Lower bound of the 95% confidence interval for the mean number of weakly connected components.
+output/results,summary_sens_k7.csv,Tabular,upper_nwcc,Numeric,Upper bound of the 95% confidence interval for the mean number of weakly connected components.
+output/results,summary_sens_k93.csv,Tabular,step,Integer,"Sequential extinction step, representing the number of primary animal taxon removals performed during the simulated extinction sequence."
+output/results,summary_sens_k93.csv,Tabular,garden,Categorical,Unique identifier of the sampled garden.
+output/results,summary_sens_k93.csv,Tabular,mean_species,Numeric,Mean number of remaining food-web nodes across simulation replicates.
+output/results,summary_sens_k93.csv,Tabular,sd_species,Numeric,Standard deviation of the number of remaining food-web nodes across simulation replicates.
+output/results,summary_sens_k93.csv,Tabular,mean_lwcc,Numeric,Mean number of nodes belonging to the largest weakly connected component across simulation replicates.
+output/results,summary_sens_k93.csv,Tabular,sd_lwcc,Numeric,Standard deviation of the size of the largest weakly connected component across simulation replicates.
+output/results,summary_sens_k93.csv,Tabular,mean_nwcc,Numeric,Mean number of weakly connected components remaining in the food web across simulation replicates.
+output/results,summary_sens_k93.csv,Tabular,sd_nwcc,Numeric,Standard deviation of the number of weakly connected components across simulation replicates.
+output/results,summary_sens_k93.csv,Tabular,n,Integer,Number of extinction simulation replicates contributing to the summary statistics at the corresponding garden and extinction step.
+output/results,summary_sens_k93.csv,Tabular,se_species,Numeric,Standard error of the mean number of remaining food-web nodes across simulation replicates.
+output/results,summary_sens_k93.csv,Tabular,lower_species,Numeric,Lower bound of the 95% confidence interval for the mean number of remaining food-web nodes.
+output/results,summary_sens_k93.csv,Tabular,upper_species,Numeric,Upper bound of the 95% confidence interval for the mean number of remaining food-web nodes.
+output/results,summary_sens_k93.csv,Tabular,se_lwcc,Numeric,Standard error of the mean size of the largest weakly connected component across simulation replicates.
+output/results,summary_sens_k93.csv,Tabular,lower_lwcc,Numeric,Lower bound of the 95% confidence interval for the mean size of the largest weakly connected component.
+output/results,summary_sens_k93.csv,Tabular,upper_lwcc,Numeric,Upper bound of the 95% confidence interval for the mean size of the largest weakly connected component.
+output/results,summary_sens_k93.csv,Tabular,se_nwcc,Numeric,Standard error of the mean number of weakly connected components across simulation replicates.
+output/results,summary_sens_k93.csv,Tabular,lower_nwcc,Numeric,Lower bound of the 95% confidence interval for the mean number of weakly connected components.
+output/results,summary_sens_k93.csv,Tabular,upper_nwcc,Numeric,Upper bound of the 95% confidence interval for the mean number of weakly connected components.
+output/tables,Table_S6.csv,Tabular,model,Categorical,Identifier of the structural equation model (SEM) being evaluated.
+output/tables,Table_S6.csv,Tabular,fisher_C,Numeric,Fisher's C statistic assessing overall SEM fit by combining tests of directed separation implied by the hypothesised model structure.
+output/tables,Table_S6.csv,Tabular,fisher_df,Integer,Degrees of freedom associated with Fisher's C statistic.
+output/tables,Table_S6.csv,Tabular,fisher_p,Numeric,P-value associated with Fisher's C statistic.
+output/tables,Table_S6.csv,Tabular,AIC.AIC,Numeric,"Akaike Information Criterion (AIC), assessing relative model support while accounting for model complexity."
+output/tables,Table_S6.csv,Tabular,AIC.K,Integer,Number of estimated model parameters used in the calculation of AIC.
+output/tables,Table_S6.csv,Tabular,AIC.n,Integer,Sample size associated with the calculation of AIC.
+output/tables,Table_S4.docx,Formatted table,N/A,N/A,"Supplementary Table S4, containing model results for trophic richness, food-web composition and network structure, as presented in the supplementary material."
+output/tables,Table_S5.docx,Formatted table,N/A,N/A,"Supplementary Table S5, containing model results for food-web robustness, as presented in the supplementary material."
+output/tables,Table_S7.docx,Formatted table,N/A,N/A,"Supplementary Table S7, containing results of sensitivity analyses comparing alternative model distributions, as presented in the supplementary material."
